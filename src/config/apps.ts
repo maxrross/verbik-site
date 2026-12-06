@@ -39,8 +39,6 @@ export interface AppConfig {
 export interface SiteUiCopy {
     hero: {
         overviewLabel: string;
-        featureLinkDesktop: string;
-        featureLinkMobile: string;
         appIconAlt: string;
         heroPreviewAlt: string;
         sidePreviewAlt: string;
@@ -65,8 +63,6 @@ const SITE_UI_COPY: Record<SiteLocale, SiteUiCopy> = {
     en: {
         hero: {
             overviewLabel: "Hebrew verbs",
-            featureLinkDesktop: "{{appName}} — Hebrew dictionary, verb tables, and practice",
-            featureLinkMobile: "Explore features",
             appIconAlt: "{{appName}} icon",
             heroPreviewAlt: "{{appName}} hero preview",
             sidePreviewAlt: "{{appName}} iPhone preview {{index}}",

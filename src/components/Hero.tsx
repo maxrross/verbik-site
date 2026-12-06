@@ -3,7 +3,6 @@
 import { motion } from "framer-motion";
 import Image from "next/image";
 import { AppConfig, SiteUiCopy } from "../config/apps";
-import { ArrowRight, DownloadSimple } from "@phosphor-icons/react/dist/ssr";
 import { AnimatedIcon } from "./AnimatedIcon";
 
 type FloatSide = "left" | "right";
@@ -279,22 +278,6 @@ export function Hero({
                             <span className="text-white">{downloadLabel}</span>
                         </a>
                     </div>
-
-                    <p className="flex w-full justify-center pt-1 sm:pt-2">
-                        <a
-                            className="relative z-10 flex w-full sm:w-auto items-center justify-between sm:justify-start sm:max-w-[620px] lg:max-w-full text-gray-700 bg-gray-50 hover:bg-white shadow-outline px-4 py-3 gap-3 rounded-2xl sm:rounded-3xl transition"
-                            href="#features"
-                        >
-                            <span className="flex items-center justify-center w-7 h-7 rounded-full bg-white shadow-outline">
-                                <DownloadSimple width={14} height={14} weight="bold" className="text-zinc-600" />
-                            </span>
-                            <span className="hidden sm:inline-block">
-                                {interpolate(copy.featureLinkDesktop, { appName: app.appName })}
-                            </span>
-                            <span className="sm:hidden">{copy.featureLinkMobile}</span>
-                            <ArrowRight width={18} height={18} className="text-gray-400 flex-shrink-0" weight="bold" />
-                        </a>
-                    </p>
                 </motion.div>
             </div>
         </section>

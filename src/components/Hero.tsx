@@ -257,7 +257,7 @@ export function Hero({
                     {app.appName}
                 </motion.h1>
 
-                <motion.p className="text-[1.75rem] leading-[1.05] sm:text-5xl font-bold max-w-[18ch] lg:max-w-full text-zinc-900">
+                <motion.p className="text-[1.75rem] leading-[1.05] sm:text-5xl font-bold max-w-[18ch] lg:max-w-full text-balance text-zinc-900">
                     {app.tagline}
                 </motion.p>
 

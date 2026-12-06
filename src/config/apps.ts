@@ -87,7 +87,7 @@ export const apps: AppConfig[] = [
     {
         slug: "verbik",
         appName: "Verbik",
-        tagline: "One verb. Every tense.",
+        tagline: "Your shortcut to better Hebrew.",
         description:
             "Look up Hebrew words and verb forms, see how they work, and practice what you want to remember. Verbik brings a Hebrew dictionary, conjugation tables, and vocabulary practice together on iPhone and iPad.",
         accentColor: "#5A00F5",

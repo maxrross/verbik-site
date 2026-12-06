@@ -16,22 +16,15 @@ export type DemoScenario = {
     pos?: string;
 };
 
+// Home page demo: Hebrew only. The language pages pass their own scenarios.
 const defaultScenarios: DemoScenario[] = [
     {
-        flag: "🇷🇺",
-        language: "Russian",
-        query: "говорю",
-        lemma: "говори́ть",
-        translation: "to speak, to talk",
-        chips: ["present", "1st person", "singular"],
-    },
-    {
-        flag: "🇪🇸",
-        language: "Spanish",
-        query: "sepa",
-        lemma: "saber",
-        translation: "to know",
-        chips: ["present subjunctive", "irregular"],
+        flag: "🇮🇱",
+        language: "Hebrew",
+        query: "diber",
+        lemma: "לדבר",
+        translation: "to speak",
+        chips: ["transliteration", "past", "he"],
     },
     {
         flag: "🇮🇱",
@@ -43,12 +36,13 @@ const defaultScenarios: DemoScenario[] = [
         rtl: true,
     },
     {
-        flag: "🇮🇹",
-        language: "Italian",
-        query: "sono",
-        lemma: "essere",
-        translation: "to be",
-        chips: ["present", "1st person", "irregular"],
+        flag: "🇮🇱",
+        language: "Hebrew",
+        query: "ואכלתי",
+        lemma: "לאכול",
+        translation: "to eat",
+        chips: ["past", "1st person", "attached ו־ prefix"],
+        rtl: true,
     },
 ];
 

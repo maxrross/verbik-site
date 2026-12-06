@@ -30,13 +30,13 @@ export default function HomePage() {
         name: app.appName,
         description: app.description,
         applicationCategory: "ReferenceApplication",
-        operatingSystem: "iOS 17.0 or later",
+        operatingSystem: "iOS 17.0 or later, iPadOS 17.0 or later",
         url: pageUrl,
         downloadUrl: app.appStoreUrl,
         sameAs: app.appStoreUrl,
         image: new URL(app.iconImage, studio.siteUrl).toString(),
         screenshot: app.galleryImages.map((image) => new URL(image, studio.siteUrl).toString()),
-        softwareVersion: "1.8",
+        softwareVersion: "1.9.6",
         featureList: app.features.map((feature) => feature.title),
         offers: [
             {
@@ -90,7 +90,7 @@ export default function HomePage() {
             <FAQ app={app} />
             <PrivacyBadge message={app.privacyMessage} app={app} />
             <SupportCards app={app} />
-            <DownloadCTA app={app} copy={uiCopy.downloadCta} />
+            <DownloadCTA app={app} copy={{ ...uiCopy.downloadCta, subtitle: uiCopy.downloadCta.homeSubtitle }} />
         </div>
     );
 }

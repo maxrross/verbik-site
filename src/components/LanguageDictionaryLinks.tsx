@@ -2,21 +2,27 @@ import Link from "next/link";
 import { ArrowRight } from "@phosphor-icons/react/dist/ssr";
 import { dictionaryPages } from "../config/languages";
 
+// Hebrew leads; the other dictionaries keep their original order after it.
+const orderedPages = [
+    ...dictionaryPages.filter((page) => page.slug === "hebrew-verb-dictionary"),
+    ...dictionaryPages.filter((page) => page.slug !== "hebrew-verb-dictionary"),
+];
+
 export function LanguageDictionaryLinks() {
     return (
         <section id="dictionaries" className="container scroll-mt-24 py-16 sm:py-20 md:py-24">
             <div className="mx-auto mb-10 max-w-4xl text-center sm:mb-14">
                 <small className="mb-5 inline-flex items-center gap-2 rounded-full bg-[#F1ECFF] px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-[#5A00F5]">
-                    Six sourced dictionaries
+                    Dictionaries
                 </small>
-                <h2 className="text-3xl font-bold text-zinc-900 md:text-5xl">One app for six language-specific grammar systems</h2>
+                <h2 className="text-3xl font-bold text-zinc-900 md:text-5xl">Hebrew first. Five more languages included.</h2>
                 <p className="mx-auto mt-5 max-w-3xl text-base text-zinc-600 sm:text-lg md:text-xl">
-                    Each language gets its own search rules and grammar layout—not a generic table forced onto every word.
+                    Spanish, Russian, Italian, French, and Portuguese come with the same search, verb tables, and practice.
                 </p>
             </div>
 
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-                {dictionaryPages.map((page) => {
+                {orderedPages.map((page) => {
                     const example = page.searchExamples[0];
                     return (
                         <Link

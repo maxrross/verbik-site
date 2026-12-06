@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { studio } from "./studio";
 
-export const defaultSiteTitle = "Verbik: Offline Verb Dictionary for iPhone";
-export const defaultSiteDescription = "An offline Russian, Spanish, Italian, French, European Portuguese, and Hebrew verb dictionary for iPhone. Search any word form and see complete grammar tables.";
+export const defaultSiteTitle = "Verbik: Hebrew Verbs, Dictionary & Practice";
+export const defaultSiteDescription = "Look up Hebrew words and verb forms with or without niqqud, see every tense with roots and binyanim, and practice what you want to remember. On iPhone and iPad.";
 
 export function buildPageMetadata({
     title,

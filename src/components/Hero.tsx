@@ -32,8 +32,8 @@ export function Hero({
     const hasExternalStoreUrl = app.appStoreUrl.startsWith("http");
     const hideHeroScreensOnSmallest = "max-[380px]:hidden";
     const heroFramedImages = {
-        center: "/apps/verbik/hero-center-framed.png",
-        sides: ["/apps/verbik/hero-side-left-angled.png", "/apps/verbik/hero-side-right-angled.png"] as [string, string],
+        center: "/apps/verbik/hero-he-center.png",
+        sides: ["/apps/verbik/hero-he-side-left.png", "/apps/verbik/hero-he-side-right.png"] as [string, string],
     };
     const heroPrimaryImage = heroFramedImages.center;
     const heroSecondaryImages = heroFramedImages.sides;
@@ -279,11 +279,6 @@ export function Hero({
                             <span className="text-white">{downloadLabel}</span>
                         </a>
                     </div>
-
-                    <p className="max-w-[44ch] px-4 text-sm text-zinc-600 sm:px-0">
-                        {app.downloadCtaNote ||
-                            interpolate(copy.defaultDownloadNote, { appName: app.appName })}
-                    </p>
 
                     <p className="flex w-full justify-center pt-1 sm:pt-2">
                         <a

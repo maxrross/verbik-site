@@ -2,17 +2,21 @@ import { AppConfig } from "../config/apps";
 import { AnimatedIcon } from "./AnimatedIcon";
 import { ArrowRight } from "@phosphor-icons/react/dist/ssr";
 
-const cyclingForms = ["hablaría", "habló", "hablaremos"];
+// Forms of לדבר (to speak): "I spoke", "we/they speak", "he will speak".
+const cyclingForms = ["דיברתי", "מדברים", "ידבר"];
+const cyclingLemma = "לדבר";
 const scriptTiles = [
-    { glyph: "Я", label: "Russian" },
     { glyph: "Ñ", label: "Spanish" },
+    { glyph: "Я", label: "Russian" },
     { glyph: "È", label: "Italian" },
-    { glyph: "א", label: "Hebrew" },
+    { glyph: "Ç", label: "French" },
+    { glyph: "Ã", label: "Portuguese" },
 ];
+// Past tense of לדבר.
 const conjugationRows = [
-    { person: "yo", form: "hablo" },
-    { person: "tú", form: "hablas" },
-    { person: "él / ella", form: "habla" },
+    { person: "I", form: "דיברתי" },
+    { person: "you (m.)", form: "דיברת" },
+    { person: "he", form: "דיבר" },
 ];
 
 function Vignette({ icon, app }: { icon: string; app: AppConfig }) {
@@ -24,6 +28,8 @@ function Vignette({ icon, app }: { icon: string; app: AppConfig }) {
                         {cyclingForms.map((form, i) => (
                             <span
                                 key={form}
+                                lang="he"
+                                dir="rtl"
                                 className={`word-cycle absolute inset-0 ${i === 0 ? "" : "opacity-0"}`}
                                 style={{ animationDelay: `${i * 2}s` }}
                             >
@@ -34,10 +40,12 @@ function Vignette({ icon, app }: { icon: string; app: AppConfig }) {
                 </span>
                 <ArrowRight className="h-4 w-4 shrink-0 text-zinc-400" weight="bold" />
                 <span
+                    lang="he"
+                    dir="rtl"
                     className="rounded-full px-3.5 py-2 text-sm font-semibold text-white"
                     style={{ backgroundColor: app.accentColor }}
                 >
-                    hablar
+                    {cyclingLemma}
                 </span>
             </div>
         );
@@ -45,12 +53,12 @@ function Vignette({ icon, app }: { icon: string; app: AppConfig }) {
 
     if (icon === "character.book.closed.fill") {
         return (
-            <div className="flex items-center justify-center gap-2.5">
+            <div className="flex flex-wrap items-center justify-center gap-2">
                 {scriptTiles.map((tile, i) => (
                     <span
                         key={tile.label}
                         title={tile.label}
-                        className="flex h-12 w-12 items-center justify-center rounded-xl text-xl font-bold animate-float-gentle"
+                        className="flex h-10 w-10 items-center justify-center rounded-xl text-lg font-bold animate-float-gentle"
                         style={{
                             color: app.accentColor,
                             backgroundColor: app.accentColorLight,
@@ -74,7 +82,7 @@ function Vignette({ icon, app }: { icon: string; app: AppConfig }) {
                         style={{ animationDelay: `${i * 1.5}s` }}
                     >
                         <span className="text-zinc-500">{row.person}</span>
-                        <span className="font-semibold text-zinc-900">{row.form}</span>
+                        <span lang="he" dir="rtl" className="font-semibold text-zinc-900">{row.form}</span>
                     </div>
                 ))}
             </div>

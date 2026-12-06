@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="Verbik blue and purple gradient background">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#003b82"/>
+      <stop offset="0.52" stop-color="#3405ad"/>
+      <stop offset="1" stop-color="#590ede"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.14" cy="0.08" r="0.9">
+      <stop offset="0" stop-color="#8ec5ff" stop-opacity="0.7"/>
+      <stop offset="0.55" stop-color="#283eaf" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#1b057b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violet" cx="0.92" cy="0.92" r="0.7">
+      <stop offset="0" stop-color="#a78bff" stop-opacity="0.62"/>
+      <stop offset="1" stop-color="#590ede" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#base)"/>
+  <rect width="1600" height="1000" fill="url(#glow)"/>
+  <rect width="1600" height="1000" fill="url(#violet)"/>
+</svg>

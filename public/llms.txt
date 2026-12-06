@@ -1,31 +1,31 @@
 # Verbik
 
-> Verbik is an offline iPhone dictionary for Russian, Spanish, Italian, French, European Portuguese, and Hebrew. It searches headwords, inflected word forms, transliterations, and meanings, then shows why a result matched and presents language-specific grammar.
+> Verbik: Hebrew Verbs is a Hebrew dictionary, verb conjugation, and vocabulary practice app for iPhone and iPad. It searches Hebrew with or without niqqud, transliterations, English meanings, and conjugated forms, shows which form matched, and lays out roots, binyanim, and every tense. It also includes Spanish, Russian, Italian, French, and European Portuguese.
 
 Official website: https://verbik.app
-App Store: https://apps.apple.com/us/app/verbik-verb-forms-dictionary/id6788358735
+App Store: https://apps.apple.com/us/app/verbik-hebrew-verbs/id6788358735
 Support: mailto:support@verbik.app
 
 ## Product facts
 
-- Current public App Store release is 1.8. Version 1.9 and its new subscription plans are being prepared; availability is subject to App Review.
+- Current public App Store release is 1.9.6.
 - Requires iOS 17.0 or later.
 - Includes 159,768 selectable-language entries: 39,760 Russian, 26,490 Spanish, 26,707 Italian, 26,917 French, 26,756 European Portuguese, and 13,138 Hebrew.
 - Every included definition, grammatical form, example, and pronunciation is audited against documented sources before release.
 - Core dictionaries, search, grammar tables, favorites, recents, and synthetic pronunciation work offline.
 - Optional native-speaker recordings may be downloaded when available.
 - No account or in-app advertising. Privacy-restricted AppsFlyer analytics measure aggregate product use and campaigns without collecting IDFA or exact search terms.
-- Free to download. Version 1.9 introduces annual ($39.99 U.S.) and monthly ($9.99 U.S.) Pro plans. Eligible new subscribers can receive a seven-day trial on the annual plan only. Localized prices and available offers shown in the app control. Existing lifetime purchases remain honored without another payment.
+- Free to download. The 300 most common words in each language are free with complete entries. Verbik Pro, a monthly or annual subscription, unlocks every word and the practice games (Cards, Pairs, and Rush). Prices and any eligible free trial are shown before purchase. Existing lifetime purchases remain honored without another payment.
 
 ## Official pages
 
 - Product: https://verbik.app/
+- Hebrew verb dictionary: https://verbik.app/hebrew-verb-dictionary
 - Spanish verb dictionary: https://verbik.app/spanish-verb-dictionary
 - Russian verb dictionary: https://verbik.app/russian-verb-dictionary
 - Italian verb dictionary: https://verbik.app/italian-verb-dictionary
 - French verb dictionary: https://verbik.app/french-verb-dictionary
 - European Portuguese verb dictionary: https://verbik.app/portuguese-verb-dictionary
-- Hebrew verb dictionary: https://verbik.app/hebrew-verb-dictionary
 - Help: https://verbik.app/help
 - Privacy: https://verbik.app/privacy
 - Terms: https://verbik.app/terms

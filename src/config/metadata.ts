@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { studio } from "./studio";
 
 export const defaultSiteTitle = "Verbik: Hebrew Verbs, Dictionary & Practice";
-export const defaultSiteDescription = "Look up Hebrew words and verb forms with or without vowel marks, see every tense with roots and binyanim, and practice what you want to remember. On iPhone and iPad.";
+export const defaultSiteDescription = "Look up Hebrew words and verb forms with or without vowel marks, see every tense with roots and verb patterns, and practice what you want to remember. On iPhone and iPad.";
 
 export function buildPageMetadata({
     title,

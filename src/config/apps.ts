@@ -126,7 +126,7 @@ export const apps: AppConfig[] = [
             {
                 icon: "textformat.abc",
                 title: "One verb. Every tense.",
-                body: "Explore conjugations, roots, and binyanim. See forms by tense, person, and gender, with transliteration and pronunciation.",
+                body: "Explore conjugations, roots, and verb patterns. See forms by tense, person, and gender, with transliteration and pronunciation.",
             },
             {
                 icon: "speaker.wave.2",
@@ -156,7 +156,7 @@ export const apps: AppConfig[] = [
             },
             {
                 title: "See the whole verb",
-                description: "Get the infinitive, root, and binyan, with every tense laid out by person and gender.",
+                description: "Get the infinitive, root, and verb pattern, with every tense laid out by person and gender.",
             },
             {
                 title: "Save it and practice",
@@ -172,7 +172,7 @@ export const apps: AppConfig[] = [
             },
             {
                 title: "Every tense at a glance",
-                description: "Past, present, and future forms laid out by person and gender, with vowel marks, transliteration, the root, and the binyan at the top.",
+                description: "Past, present, and future forms laid out by person and gender, with vowel marks, transliteration, the root, and the verb pattern at the top.",
                 imageAlt: "Verbik Hebrew verb table on iPhone",
                 imageSrc: "/apps/verbik/hero-he-center.png",
             },
@@ -180,13 +180,13 @@ export const apps: AppConfig[] = [
         painPoints: [
             "A conjugated Hebrew form doesn't show up when you look it up",
             "Hebrew without vowel marks is hard to sound out",
-            "Roots, binyanim, and verb tables are spread across different sites",
+            "Roots, verb patterns, and conjugation tables are spread across different sites",
             "A new word is easy to forget after one lookup",
         ],
         solutions: [
             "Search any form, with or without vowel marks, and see which form matched",
             "See vowel marks, transliteration, and pronunciation for each word",
-            "Keep the root, binyan, and every tense of a verb in one place",
+            "Keep a verb's root, pattern, and every tense in one place",
             "Save favorites and practice them with Cards, Pairs, and Rush",
         ],
         faqItems: [
@@ -195,8 +195,8 @@ export const apps: AppConfig[] = [
                 answer: "Yes. Search Hebrew with or without vowel marks, use transliteration, or enter an English meaning. You can also search a conjugated form, and Verbik shows which form matched.",
             },
             {
-                question: "Does Verbik show roots and binyanim?",
-                answer: "Yes. Verb entries show the root and binyan, with forms by tense, person, and gender, plus transliteration and pronunciation.",
+                question: "Does Verbik show roots and verb patterns?",
+                answer: "Yes. Verb entries show the root and verb pattern, with forms by tense, person, and gender, plus transliteration and pronunciation.",
             },
             {
                 question: "How does practice work?",

@@ -1,6 +1,6 @@
 # Verbik
 
-> Verbik: Hebrew Verbs is a Hebrew dictionary, verb conjugation, and vocabulary practice app for iPhone and iPad. It searches Hebrew with or without vowel marks, transliterations, English meanings, and conjugated forms, shows which form matched, and lays out roots, binyanim, and every tense. It also includes Spanish, Russian, Italian, French, and European Portuguese.
+> Verbik: Hebrew Verbs is a Hebrew dictionary, verb conjugation, and vocabulary practice app for iPhone and iPad. It searches Hebrew with or without vowel marks, transliterations, English meanings, and conjugated forms, shows which form matched, and lays out roots, verb patterns, and every tense. It also includes Spanish, Russian, Italian, French, and European Portuguese.
 
 Official website: https://verbik.app
 App Store: https://apps.apple.com/us/app/verbik-hebrew-verbs/id6788358735

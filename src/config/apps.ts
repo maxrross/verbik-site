@@ -121,7 +121,7 @@ export const apps: AppConfig[] = [
             {
                 icon: "text.magnifyingglass",
                 title: "Search the form. Find the word.",
-                body: "Search Hebrew with or without niqqud, use transliteration, or enter an English meaning. Look up a conjugated form to find its dictionary entry and see which form matched.",
+                body: "Search Hebrew with or without vowel marks, use transliteration, or enter an English meaning. Look up a conjugated form to find its dictionary entry and see which form matched.",
             },
             {
                 icon: "textformat.abc",
@@ -152,7 +152,7 @@ export const apps: AppConfig[] = [
         steps: [
             {
                 title: "Search the form you saw",
-                description: "Type Hebrew with or without niqqud, a transliteration like diber, or an English meaning.",
+                description: "Type Hebrew with or without vowel marks, a transliteration like diber, or an English meaning.",
             },
             {
                 title: "See the whole verb",
@@ -172,27 +172,27 @@ export const apps: AppConfig[] = [
             },
             {
                 title: "Every tense at a glance",
-                description: "Past, present, and future forms laid out by person and gender, with niqqud, transliteration, the root, and the binyan at the top.",
+                description: "Past, present, and future forms laid out by person and gender, with vowel marks, transliteration, the root, and the binyan at the top.",
                 imageAlt: "Verbik Hebrew verb table on iPhone",
                 imageSrc: "/apps/verbik/hero-he-center.png",
             },
         ],
         painPoints: [
             "A conjugated Hebrew form doesn't show up when you look it up",
-            "Text without niqqud is hard to sound out",
+            "Hebrew without vowel marks is hard to sound out",
             "Roots, binyanim, and verb tables are spread across different sites",
             "A new word is easy to forget after one lookup",
         ],
         solutions: [
-            "Search any form, with or without niqqud, and see which form matched",
+            "Search any form, with or without vowel marks, and see which form matched",
             "See vowel marks, transliteration, and pronunciation for each word",
             "Keep the root, binyan, and every tense of a verb in one place",
             "Save favorites and practice them with Cards, Pairs, and Rush",
         ],
         faqItems: [
             {
-                question: "Can I search Hebrew without niqqud?",
-                answer: "Yes. Search Hebrew with or without niqqud (vowel marks), use transliteration, or enter an English meaning. You can also search a conjugated form, and Verbik shows which form matched.",
+                question: "Can I search Hebrew without vowel marks?",
+                answer: "Yes. Search Hebrew with or without vowel marks, use transliteration, or enter an English meaning. You can also search a conjugated form, and Verbik shows which form matched.",
             },
             {
                 question: "Does Verbik show roots and binyanim?",

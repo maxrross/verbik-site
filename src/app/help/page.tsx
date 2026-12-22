@@ -4,13 +4,13 @@ import { buildPageMetadata } from "../../config/metadata";
 
 export const metadata = buildPageMetadata({
     title: "Help & Support",
-    description: "Verbik help for word forms, offline dictionaries, practice games, Pro plans, existing lifetime purchases, restoration, and troubleshooting.",
+    description: "Verbik help for word forms, offline Hebrew lookup, practice games, Pro plans, existing lifetime purchases, restoration, and troubleshooting.",
     path: "/help",
 });
 
 const commonQuestions = [
-    { question: "Does Verbik need an internet connection?", answer: "No for core use. Search, dictionary entries, grammar tables, favorites, recents, and synthetic pronunciation work offline. StoreKit purchases, feedback, and optional native-speaker recordings need a connection." },
-    { question: "Is Verbik a subscription?", answer: "Version 1.9 introduces annual and monthly Pro plans for new customers, with a 7-day annual trial for eligible new subscribers. Until 1.9 is available, the offers in your installed version apply. Existing lifetime purchases keep full access without a subscription." },
+    { question: "Does Verbik need an internet connection?", answer: "Core features work offline after access is verified. Search, dictionary entries, grammar tables, favorites, recents, and synthetic pronunciation work offline. StoreKit purchases, feedback, and optional native-speaker recordings need a connection." },
+    { question: "Is Verbik a subscription?", answer: "The 300 most common Hebrew words are free. Pro is a monthly or annual subscription. Existing lifetime purchases keep full access without a subscription." },
     { question: "How do I restore Verbik Pro?", answer: "Open Verbik, choose More, then tap Restore purchases while signed into the Apple Account that made the purchase." },
     { question: "Can I report a wrong word or form?", answer: "Yes. Open More, choose Request a Feature or Fix, select Word correction, and include the word, language, and what appears wrong." },
 ];
@@ -39,7 +39,7 @@ export default function HelpIndex() {
                 <section id="getting-started" className="scroll-mt-24 rounded-2xl bg-white p-5 shadow-outline sm:p-6">
                     <h2 className="mb-3 text-xl font-semibold text-zinc-900">Getting started</h2>
                     <ol className="list-decimal space-y-2 pl-5 text-zinc-600">
-                        <li>Choose Russian, Spanish, Italian, French, European Portuguese, or Hebrew. In version 1.9, new users can preview a real word before choosing a Pro plan.</li>
+                        <li>Choose a goal and level, then try the example. To use the free dictionary, close the plans screen with the X.</li>
                         <li>Choose the language in which you want definitions where translated glosses are available.</li>
                         <li>Type a headword, conjugated or declined form, transliteration, or meaning.</li>
                         <li>Open a result to see why it matched, then review grammar, pronunciation, examples, frequency, and related entries.</li>
@@ -48,11 +48,15 @@ export default function HelpIndex() {
                     <p className="mt-3 text-zinc-600">No account or sign-in is required.</p>
                 </section>
 
+                <section id="languages" className="rounded-2xl p-5 shadow-outline sm:p-6">
+                    <h2 className="mb-2 text-xl font-semibold text-zinc-900">Where did the other dictionaries go?</h2>
+                    <p>Starting with 1.10.0, Verbik teaches Hebrew only. Spanish, Russian, Italian, French and European Portuguese dictionaries are no longer available. Changing the translation language changes the meanings you read for Hebrew words.</p>
+                    <p className="mt-3">Looking up Spanish verbs in another dictionary? Start with the infinitive, such as hablar for hablo. For help with a previous purchase, <a href="#contact" className="font-semibold">contact support</a>.</p>
+                </section>
+
                 <section id="search" className="scroll-mt-24 rounded-2xl bg-white p-5 shadow-outline sm:p-6">
                     <h2 className="mb-3 text-xl font-semibold text-zinc-900">Searching word forms</h2>
                     <ul className="list-disc space-y-2 pl-5 text-zinc-600">
-                        <li><strong className="text-zinc-800">Spanish, Italian, French, and European Portuguese:</strong> enter a conjugated form to find its infinitive and complete verb table.</li>
-                        <li><strong className="text-zinc-800">Russian:</strong> search Cyrillic, an inflected form, an English meaning, or learner transliteration.</li>
                         <li><strong className="text-zinc-800">Hebrew:</strong> search with or without niqqud, common typed apostrophes, attached prefixes, or transliteration.</li>
                         <li><strong className="text-zinc-800">Meanings:</strong> use a translated meaning when you do not know the headword.</li>
                     </ul>
@@ -62,7 +66,7 @@ export default function HelpIndex() {
                 <section id="offline" className="scroll-mt-24 rounded-2xl border border-violet-200 bg-violet-50 p-5 sm:p-6">
                     <h2 className="mb-3 text-xl font-semibold text-zinc-900">Offline use and privacy</h2>
                     <ul className="list-disc space-y-2 pl-5 text-zinc-700">
-                        <li>The six dictionaries, search index, grammar tables, favorites, recents, and synthetic speech are bundled or processed on-device.</li>
+                        <li>The Hebrew dictionary, search index, grammar tables, favorites, recents, and synthetic speech are bundled or processed on-device.</li>
                         <li>Verbik needs no account and displays no in-app ads. Privacy-restricted analytics measure product use and campaigns without sending exact search terms or collecting IDFA.</li>
                         <li>Favorites, recent entries, and language choices may sync through your Apple iCloud account.</li>
                         <li>Purchases, optional native audio, and feedback require a network connection.</li>
@@ -76,7 +80,7 @@ export default function HelpIndex() {
                         <li>Tap the speaker on an entry to listen.</li>
                         <li>Verbik prefers a compatible native-speaker recording when one is available and your device is online.</li>
                         <li>If no recording is available, Verbik uses Apple&apos;s on-device language-aware speech, including an IPA or Hebrew-aware fallback where supported.</li>
-                        <li>Russian stress, transliteration, Hebrew niqqud, and IPA appear only where the source entry provides reliable data.</li>
+                        <li>Transliteration, Hebrew niqqud, and IPA appear only where the source entry provides reliable data.</li>
                     </ul>
                 </section>
 
@@ -90,8 +94,8 @@ export default function HelpIndex() {
                 <section id="pro" className="scroll-mt-24 rounded-2xl bg-white p-5 shadow-outline sm:p-6">
                     <h2 className="mb-3 text-xl font-semibold text-zinc-900">Verbik Pro and purchases</h2>
                     <ul className="list-disc space-y-2 pl-5 text-zinc-600">
-                        <li>Version 1.9 introduces annual and monthly Pro subscriptions for full dictionary and game access. Existing lifetime purchases remain valid.</li>
-                        <li>Eligible new subscribers can try the annual plan free for 7 days. It then renews at the displayed yearly price unless canceled. The monthly plan has no free trial.</li>
+                        <li>Choose <Link href="/pricing" className="font-semibold">monthly or annual Pro</Link> for the full dictionary, Daily Practice and games. Existing lifetime purchases remain valid.</li>
+                        <li>Check your plan for trial eligibility and the renewal price. If offered an extra week, sync an answer online on five separate trial days, keep the same plan with auto-renewal on, then open View progress and confirm with Apple before your trial ends.</li>
                         <li>Manage or cancel subscriptions in Apple Account settings. Deleting the app does not cancel a subscription.</li>
                         <li>To restore, tap <strong className="text-zinc-800">Restore Purchases</strong> on the welcome screen, paywall, or More screen while signed into the purchasing Apple Account.</li>
                         <li>Apple handles charges and refunds. Request a refund at <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener noreferrer" className="font-medium text-[#5A00F5]">reportaproblem.apple.com</a>.</li>
@@ -102,7 +106,7 @@ export default function HelpIndex() {
                     <h2 className="mb-3 text-xl font-semibold text-zinc-900">Troubleshooting</h2>
                     <ul className="list-disc space-y-2 pl-5 text-zinc-600">
                         <li><strong className="text-zinc-800">Dictionary will not open:</strong> force-close Verbik, reopen it, and use Retry if shown. If the bundled database still fails, reinstall the latest App Store version.</li>
-                        <li><strong className="text-zinc-800">No result:</strong> remove punctuation, try the headword or transliteration, switch to the correct learning language, or search a translated meaning.</li>
+                        <li><strong className="text-zinc-800">No result:</strong> remove punctuation, try the headword or transliteration, or search a translated meaning.</li>
                         <li><strong className="text-zinc-800">Audio will not play:</strong> raise media volume, stop another audio session, and connect to the internet if the entry uses a native recording.</li>
                         <li><strong className="text-zinc-800">Pro is missing:</strong> confirm the Apple Account, connect to the internet, then use More → Restore purchases.</li>
                         <li><strong className="text-zinc-800">Sync is delayed:</strong> confirm iCloud is enabled, then reopen Verbik on both devices.</li>

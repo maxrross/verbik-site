@@ -14,14 +14,14 @@ export function SiteNav() {
             </Link>
 
             <nav aria-label="Main navigation" className="hidden items-center gap-1 sm:flex">
-                <Link href="/#dictionaries" className="rounded-full px-4 py-2.5 text-zinc-700 transition hover:bg-gray-50 hover:text-zinc-900">Dictionaries</Link>
+                <Link href="/hebrew-verb-dictionary" className="rounded-full px-4 py-2.5 text-zinc-700 transition hover:bg-gray-50 hover:text-zinc-900">Dictionary</Link>
                 <Link href="/#features" className="rounded-full px-4 py-2.5 text-zinc-700 transition hover:bg-gray-50 hover:text-zinc-900">Features</Link>
                 <Link href="/help" className="rounded-full px-4 py-2.5 text-zinc-700 transition hover:bg-gray-50 hover:text-zinc-900">Help</Link>
-                <Link href="/privacy" className="hidden rounded-full px-4 py-2.5 text-zinc-700 transition hover:bg-gray-50 hover:text-zinc-900 md:block">Privacy</Link>
+                <Link href="/pricing" className="hidden rounded-full px-4 py-2.5 text-zinc-700 transition hover:bg-gray-50 hover:text-zinc-900 md:block">Pricing</Link>
             </nav>
 
             <a
-                href={app.appStoreUrl}
+                href={app.campaignUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-full bg-zinc-900 px-4 py-2.5 font-semibold text-white transition hover:bg-zinc-800"

@@ -26,7 +26,7 @@ export function DownloadCTA({ app, copy }: { app: AppConfig; copy: SiteUiCopy["d
                 </p>
 
                 <a
-                    href={app.appStoreUrl}
+                    href={app.campaignUrl}
                     target={hasExternalStoreUrl ? "_blank" : undefined}
                     rel={hasExternalStoreUrl ? "noopener noreferrer" : undefined}
                     className="relative inline-flex w-full sm:w-auto items-center justify-center gap-3 px-6 sm:px-7 py-3.5 sm:py-4 rounded-full bg-white font-medium text-zinc-900 visited:text-zinc-900 active:text-zinc-900 hover:text-zinc-900 hover:bg-[#F1ECFF] transition shadow-[0_14px_30px_rgba(0,0,0,0.25)]"

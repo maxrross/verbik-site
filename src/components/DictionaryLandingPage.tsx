@@ -3,7 +3,7 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import { ArrowRight, CheckCircle } from "@phosphor-icons/react/dist/ssr";
 import type { DictionaryPageConfig } from "../config/languages";
-import { dictionaryPages } from "../config/languages";
+import { VerbPractice } from "./VerbPractice";
 import { studio } from "../config/studio";
 import { buildPageMetadata } from "../config/metadata";
 import { apps, getSiteUiCopy } from "../config/apps";
@@ -14,35 +14,10 @@ import { DownloadCTA } from "./DownloadCTA";
 const app = apps[0];
 
 const demoScenariosBySlug: Record<string, DemoScenario[]> = {
-    "spanish-verb-dictionary": [
-        { flag: "🇪🇸", language: "Spanish", query: "hablo", lemma: "hablar", translation: "to speak, to talk", chips: ["present", "1st person", "singular"] },
-        { flag: "🇪🇸", language: "Spanish", query: "sepa", lemma: "saber", translation: "to know", chips: ["present subjunctive", "irregular"] },
-        { flag: "🇺🇸", language: "Spanish", query: "to understand", lemma: "entender", translation: "to understand", chips: ["English search", "e → ie verb"] },
-    ],
-    "russian-verb-dictionary": [
-        { flag: "🇷🇺", language: "Russian", query: "говорю", lemma: "говори́ть", translation: "to speak, to talk", chips: ["present", "1st person", "singular"] },
-        { flag: "🇷🇺", language: "Russian", query: "книги", lemma: "кни́га", translation: "book", chips: ["plural / genitive"], pos: "noun" },
-        { flag: "🇷🇺", language: "Russian", query: "govorit", lemma: "говори́ть", translation: "to speak, to talk", chips: ["transliteration"] },
-    ],
-    "italian-verb-dictionary": [
-        { flag: "🇮🇹", language: "Italian", query: "andiamo", lemma: "andare", translation: "to go", chips: ["present", "1st person plural"] },
-        { flag: "🇮🇹", language: "Italian", query: "sono", lemma: "essere", translation: "to be", chips: ["present", "irregular"] },
-        { flag: "🇺🇸", language: "Italian", query: "to choose", lemma: "scegliere", translation: "to choose", chips: ["English search", "irregular"] },
-    ],
     "hebrew-verb-dictionary": [
         { flag: "🇮🇱", language: "Hebrew", query: "לומד", lemma: "ללמוד", translation: "to learn", chips: ["present", "masculine singular"], rtl: true },
         { flag: "🇮🇱", language: "Hebrew", query: "ואכלתי", lemma: "לאכול", translation: "to eat", chips: ["past", "1st person", "attached ו־ prefix"], rtl: true },
         { flag: "🇮🇱", language: "Hebrew", query: "lilmod", lemma: "ללמוד", translation: "to learn", chips: ["transliteration"] },
-    ],
-    "french-verb-dictionary": [
-        { flag: "🇫🇷", language: "French", query: "parlons", lemma: "parler", translation: "to speak, to talk", chips: ["present", "1st person plural"] },
-        { flag: "🇫🇷", language: "French", query: "était", lemma: "être", translation: "to be", chips: ["imperfect", "irregular"] },
-        { flag: "🇫🇷", language: "French", query: "allassions", lemma: "aller", translation: "to go", chips: ["imperfect subjunctive", "1st person plural"] },
-    ],
-    "portuguese-verb-dictionary": [
-        { flag: "🇵🇹", language: "Portuguese", query: "falámos", lemma: "falar", translation: "to speak, to talk", chips: ["preterite", "1st person plural"] },
-        { flag: "🇵🇹", language: "Portuguese", query: "são", lemma: "ser", translation: "to be", chips: ["present", "irregular"] },
-        { flag: "🇵🇹", language: "Portuguese", query: "fizéssemos", lemma: "fazer", translation: "to do, to make", chips: ["imperfect subjunctive", "1st person plural"] },
     ],
 };
 
@@ -114,9 +89,10 @@ export function DictionaryLandingPage({ page }: { page: DictionaryPageConfig }) 
                         </small>
                         <h1 className="max-w-4xl text-4xl font-bold tracking-tight text-zinc-900 sm:text-5xl lg:text-6xl">{page.heading}</h1>
                         <p className="mt-6 max-w-3xl text-lg leading-relaxed text-zinc-600 sm:text-xl">{page.intro}</p>
+                        <a href="#practice" className="mt-4 inline-block font-semibold underline">Try the free five-form exercise ↓</a>
                         <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
                             <a
-                                href={app.appStoreUrl}
+                                href={app.campaignUrl}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="inline-flex shrink-0 items-center justify-center gap-3 whitespace-nowrap rounded-xl bg-black px-6 py-4 font-semibold text-white transition hover:bg-zinc-800"
@@ -125,11 +101,11 @@ export function DictionaryLandingPage({ page }: { page: DictionaryPageConfig }) 
                                 <img src="/icons/apple-logo-white.svg" alt="" aria-hidden="true" className="h-5 w-5" />
                                 Download on the App Store
                             </a>
-                            <span className="text-sm text-zinc-500">Free to download · See Pro offers in the app</span>
+                            <span className="text-sm text-zinc-500">Free download · 300 complete entries</span>
                         </div>
                     </div>
                     <div
-                        className="relative mx-auto w-full max-w-[390px] overflow-hidden rounded-[1.75rem] p-6 shadow-[0_24px_50px_rgba(23,5,56,0.28)] sm:p-8 lg:max-w-[440px]"
+                        className="relative mx-auto hidden w-full max-w-[390px] sm:block overflow-hidden rounded-[1.75rem] p-6 shadow-[0_24px_50px_rgba(23,5,56,0.28)] sm:p-8 lg:max-w-[440px]"
                         style={{
                             backgroundImage: `url('${app.heroWallpaper}'), linear-gradient(135deg, ${app.accentGradient.from}, ${app.accentGradient.via || app.accentGradient.to}, ${app.accentGradient.to})`,
                             backgroundSize: "cover, cover",
@@ -174,56 +150,14 @@ export function DictionaryLandingPage({ page }: { page: DictionaryPageConfig }) 
                 </div>
             </section>
 
-            <section className="container py-6 sm:py-8">
-                <div
-                    className="relative grid overflow-hidden rounded-3xl shadow-outline sm:grid-cols-3"
-                    style={{ backgroundImage: "linear-gradient(135deg, #F1ECFF 0%, #FFFFFF 55%, #F1ECFF 100%)" }}
-                >
-                    <span
-                        aria-hidden="true"
-                        className="pointer-events-none absolute -right-3 -top-6 select-none text-[7rem] font-black leading-none text-[#5A00F5] opacity-[0.07] rotate-6"
-                    >
-                        {page.scriptGlyph}
-                    </span>
-                    <div className="border-b border-[#5A00F5]/10 p-6 text-center sm:border-b-0 sm:border-r">
-                        <strong className="block text-3xl font-bold text-[#5A00F5] sm:text-4xl">{page.entryCount.toLocaleString("en-US")}</strong>
-                        <span className="mt-1 block text-sm text-zinc-600">{page.name} dictionary entries</span>
-                    </div>
-                    <div className="border-b border-[#5A00F5]/10 p-6 text-center sm:border-b-0 sm:border-r">
-                        <strong className="block text-3xl font-bold text-[#5A00F5] sm:text-4xl">{page.verbCount.toLocaleString("en-US")}</strong>
-                        <span className="mt-1 block text-sm text-zinc-600">verb entries</span>
-                    </div>
-                    <div className="p-6 text-center">
-                        <strong className="block text-3xl font-bold text-[#5A00F5] sm:text-4xl">Offline</strong>
-                        <span className="mt-1 block text-sm text-zinc-600">core search and grammar</span>
-                    </div>
-                </div>
-                <p className="mt-3 text-center text-xs text-zinc-500">Counts reflect Verbik 1.3 and may grow in later dictionary updates.</p>
-                {page.sourceSummary && (
-                    <aside className="mx-auto mt-6 max-w-4xl rounded-2xl border border-violet-200 bg-violet-50 p-5 text-sm leading-relaxed text-zinc-700 sm:p-6">
-                        <strong className="block text-base text-zinc-900">Source-backed dictionary data</strong>
-                        <p className="mt-2">{page.sourceSummary}</p>
-                        {page.sourceLinks && (
-                            <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-2">
-                                {page.sourceLinks.map((source) => (
-                                    <li key={source.url}>
-                                        <a href={source.url} target="_blank" rel="noopener noreferrer" className="font-semibold text-[#5A00F5] hover:underline">
-                                            {source.label}
-                                        </a>
-                                    </li>
-                                ))}
-                            </ul>
-                        )}
-                    </aside>
-                )}
-            </section>
+            <VerbPractice />
 
             <section className="container py-14 sm:py-20">
                 <div className="mx-auto mb-10 max-w-4xl text-center sm:mb-14">
                     <small className="mb-5 inline-flex items-center gap-2 rounded-full bg-[#F1ECFF] px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-[#5A00F5]">
                         Inflected-form search
                     </small>
-                    <h2 className="text-3xl font-bold text-zinc-900 md:text-5xl">Search the word you have—not the lemma you do not know</h2>
+                    <h2 className="text-3xl font-bold text-zinc-900 md:text-5xl">Three ways to look up a Hebrew verb in Verbik</h2>
                 </div>
                 <div className="mx-auto grid max-w-6xl items-center gap-8 lg:grid-cols-2 lg:gap-14">
                     {demoScenarios && <SearchDemo app={app} scenarios={demoScenarios} />}
@@ -295,33 +229,6 @@ export function DictionaryLandingPage({ page }: { page: DictionaryPageConfig }) 
                             </details>
                         ))}
                     </div>
-                </div>
-            </section>
-
-            <section className="container pb-14 pt-6 sm:pb-20 sm:pt-8">
-                <h2 className="mb-6 text-center text-2xl font-bold text-zinc-900 sm:text-3xl">Explore all Verbik dictionaries</h2>
-                <div className="mx-auto grid max-w-4xl gap-4 sm:grid-cols-3">
-                    {dictionaryPages.filter((candidate) => candidate.slug !== page.slug).map((candidate) => (
-                        <Link
-                            key={candidate.slug}
-                            href={`/${candidate.slug}`}
-                            className="group relative flex flex-col overflow-hidden rounded-2xl bg-gray-50 p-5 shadow-outline transition hover:-translate-y-1 hover:bg-white hover:shadow-[0_18px_36px_rgba(12,34,74,0.08)]"
-                        >
-                            <span
-                                aria-hidden="true"
-                                className="pointer-events-none absolute -right-2 -top-3 select-none text-[4.5rem] font-black leading-none text-[#5A00F5] opacity-[0.07] transition duration-300 rotate-6 group-hover:-rotate-3 group-hover:scale-110"
-                            >
-                                {candidate.scriptGlyph}
-                            </span>
-                            <span className="text-3xl" aria-hidden="true">{candidate.flag}</span>
-                            <span className="mt-3 font-semibold text-zinc-900">{candidate.name} verb dictionary</span>
-                            <span className="mt-1 text-sm text-zinc-600">{candidate.entryCount.toLocaleString("en-US")} entries</span>
-                            <span className="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-[#5A00F5]">
-                                Explore {candidate.name}
-                                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" weight="bold" />
-                            </span>
-                        </Link>
-                    ))}
                 </div>
             </section>
 

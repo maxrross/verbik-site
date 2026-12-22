@@ -5,13 +5,7 @@ import { ArrowRight } from "@phosphor-icons/react/dist/ssr";
 // Forms of לדבר (to speak): "I spoke", "we/they speak", "he will speak".
 const cyclingForms = ["דיברתי", "מדברים", "ידבר"];
 const cyclingLemma = "לדבר";
-const scriptTiles = [
-    { glyph: "Ñ", label: "Spanish" },
-    { glyph: "Я", label: "Russian" },
-    { glyph: "È", label: "Italian" },
-    { glyph: "Ç", label: "French" },
-    { glyph: "Ã", label: "Portuguese" },
-];
+const scriptTiles = Array.from({ length: 5 }, (_, i) => ({ glyph: String(i+1), label: "Word " + (i+1) }));
 // Past tense of לדבר.
 const conjugationRows = [
     { person: "I", form: "דיברתי" },

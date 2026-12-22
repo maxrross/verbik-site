@@ -239,3 +239,7 @@ a.text-white:active {
 .animate-glow-shift {
     animation: glow-shift 4.8s ease-in-out infinite;
 }
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+}

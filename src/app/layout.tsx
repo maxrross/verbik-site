@@ -1,3 +1,4 @@
+import { Measurement } from "../components/Measurement";
 import type { Metadata } from "next";
 import "./globals.css";
 import { SiteNav } from "../components/SiteNav";
@@ -42,6 +43,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     return (
         <html lang="en">
             <body className="flex min-h-dvh flex-col antialiased text-base text-zinc-600 leading-relaxed selection:bg-black selection:text-white">
+                <Measurement />
                 <SiteNav />
                 <main className="flex-1 flex flex-col w-full">{children}</main>
                 <SiteFooter />

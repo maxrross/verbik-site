@@ -1,7 +1,7 @@
 export const studio = {
     name: "Verbik",
-    organizationName: "Verbik",
-    developerName: "Verbik",
+    organizationName: "Grove LLC",
+    developerName: "Grove LLC",
     headline: "Verbik",
     subheadline: "One verb. Every tense.",
     supportEmail: "support@verbik.app",

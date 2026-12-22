@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     return {
         name: "Verbik",
         short_name: "Verbik",
-        description: "Hebrew dictionary, verb tables, and practice. Also includes Spanish, Russian, Italian, French, and European Portuguese.",
+        description: "Hebrew dictionary, verb tables and daily practice for iPhone and iPad.",
         start_url: "/",
         display: "standalone",
         background_color: "#ffffff",

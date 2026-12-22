@@ -13,7 +13,7 @@ export default function PrivacyPage() {
             <article className="mx-auto max-w-4xl rounded-3xl bg-gray-50 p-5 shadow-outline sm:p-7 md:p-10">
                 <small className="mb-4 inline-flex font-semibold uppercase tracking-wider text-[#5A00F5]">Legal</small>
                 <h1 className="mb-3 text-3xl font-bold text-zinc-900 md:text-4xl">Verbik Privacy Policy</h1>
-                <p className="mb-10 text-zinc-500">Last updated: September 4, 2026</p>
+                <p className="mb-10 text-zinc-500">Last updated: December 22, 2026</p>
 
                 <div className="space-y-7 leading-relaxed text-zinc-700 md:space-y-9">
                     <section className="rounded-2xl border border-violet-200 bg-violet-50 p-5 sm:p-6">
@@ -38,7 +38,7 @@ export default function PrivacyPage() {
                     <section>
                         <h2 className="mb-2 text-xl font-semibold text-zinc-900">Core dictionary use</h2>
                         <p>
-                            Verbik&apos;s Russian, Spanish, Italian, French, European Portuguese, and Hebrew dictionary database is bundled with the app. Search queries, viewed entries, grammar tables, favorites, and synthetic text-to-speech are processed locally. We do not receive exact search terms, headwords, dictionary entry identifiers, or favorite entry identifiers, and we do not maintain a server-side search history.
+                            Verbik&apos;s Hebrew dictionary database is bundled with the app. Search queries, viewed entries, grammar tables, favorites, and synthetic text-to-speech are processed locally. We do not receive exact search terms, headwords, dictionary entry identifiers, or favorite entry identifiers, and we do not maintain a server-side search history.
                         </p>
                     </section>
 
@@ -103,14 +103,14 @@ export default function PrivacyPage() {
                     <section>
                         <h2 className="mb-2 text-xl font-semibold text-zinc-900">Purchases</h2>
                         <p>
-                            Apple processes Verbik Pro purchases through StoreKit, including existing lifetime purchases and the auto-renewable plans introduced in version 1.9. Apple handles your Apple Account, payment method, billing, refunds, and transaction records. Verbik uses verified product, transaction, offer, and expiration information to unlock Pro and distinguish paid purchases from free trials or free redemptions. TestFlight and other sandbox transactions are excluded from production purchase analytics. A local transaction identifier helps prevent duplicate analytics events. We do not receive your card number.
+                            For the optional extra practice week, our reward service verifies your signed Apple transaction and records purchase identifiers, trial time zone, qualifying days and claim status. It receives no words or answer text. Apple processes Verbik Pro purchases through StoreKit, including existing lifetime purchases and the auto-renewable plans introduced in version 1.9. Apple handles your Apple Account, payment method, billing, refunds, and transaction records. Verbik uses verified product, transaction, offer, and expiration information to unlock Pro and distinguish paid purchases from free trials or free redemptions. TestFlight and other sandbox transactions are excluded from production purchase analytics. A local transaction identifier helps prevent duplicate analytics events. We do not receive your card number.
                         </p>
                     </section>
 
                     <section>
                         <h2 className="mb-2 text-xl font-semibold text-zinc-900">Website and support email</h2>
                         <p>
-                            The website does not use an analytics or advertising tracker. Its hosting provider, Vercel, may process normal technical request data such as IP address, browser type, requested URL, and timestamps to deliver and secure the site. Emails sent to {studio.supportEmail} are routed through Cloudflare Email Routing and delivered to a Google Gmail mailbox. Those providers process messages and routing data under their own terms and policies.
+                            The website counts page views, practice starts and finishes, and App Store clicks by page and broad referral source. These requests contain no answers, search terms, user identifiers, cookies or full referrer URLs. The site respects Global Privacy Control and Do Not Track for these counts. Its hosting provider, Vercel, may process normal technical request data such as IP address, browser type, requested URL, and timestamps to deliver and secure the site. Emails sent to {studio.supportEmail} are routed through Cloudflare Email Routing and delivered to a Google Gmail mailbox. Those providers process messages and routing data under their own terms and policies.
                         </p>
                     </section>
 

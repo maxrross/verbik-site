@@ -7,6 +7,7 @@ import { useState } from "react";
 
 const sections = [
     ["Getting started", "getting-started"],
+    ["Language changes", "languages"],
     ["Searching forms", "search"],
     ["Offline & privacy", "offline"],
     ["Pronunciation", "pronunciation"],

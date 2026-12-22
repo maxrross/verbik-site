@@ -32,6 +32,7 @@ export interface AppConfig {
         testimonials: Array<{ quote: string; author: string }>;
     };
     appStoreUrl: string;
+    campaignUrl: string;
     privacyMessage?: string;
     faqItems?: Array<{ question: string; answer: string }>;
 }
@@ -76,7 +77,7 @@ const SITE_UI_COPY: Record<SiteLocale, SiteUiCopy> = {
         downloadCta: {
             eyebrow: "Get Started",
             title: "Ready to try {{appName}}?",
-            subtitle: "Search more than 159,000 entries across six languages. No account required.",
+            subtitle: "Search Hebrew forms and save words to practice. No account required.",
             buttonLabel: "Download on the App Store",
             homeSubtitle: "Look up Hebrew words, see every tense, and practice what you want to remember. No account required.",
         },
@@ -132,7 +133,7 @@ export const apps: AppConfig[] = [
             {
                 icon: "star",
                 title: "Practice your words.",
-                body: "Save words to your favorites, then review them with Cards, match words in Pairs, or test your recall in 45-second Rush rounds.",
+                body: "Save words to your favorites, then review them with Cards, match words in Pairs, or test your recall in Rush rounds.",
             },
             {
                 icon: "lock.shield",
@@ -141,8 +142,8 @@ export const apps: AppConfig[] = [
             },
             {
                 icon: "character.book.closed.fill",
-                title: "Five more languages.",
-                body: "Spanish, Russian, Italian, French, and Portuguese come with the same search, verb tables, and practice.",
+                title: "Five words a day.",
+                body: "Daily Practice in Verbik Pro picks five words at your level. Words you look up or miss in a game can come back the next day.",
             },
         ],
         steps: [
@@ -204,11 +205,11 @@ export const apps: AppConfig[] = [
             },
             {
                 question: "How much does Verbik cost?",
-                answer: "Verbik is free to download, and the 300 most common words in each language are free with complete entries. Verbik Pro unlocks every word and the practice games, with a monthly or annual subscription. Any eligible free trial and the renewal price are shown before purchase. Existing lifetime purchases keep full access.",
+                answer: "Verbik is free to download, and the 300 most common Hebrew words are free with complete entries. Verbik Pro unlocks every word and the practice games, with a monthly or annual subscription. Any eligible free trial and the renewal price are shown before purchase. Existing lifetime purchases keep full access.",
             },
             {
                 question: "Does Verbik include other languages?",
-                answer: "Yes. Spanish, Russian, Italian, French, and Portuguese come with the same search, verb tables, and practice.",
+                answer: "Verbik focuses on Modern Hebrew. As of version 1.10.0, the Spanish, Russian, Italian, French and Portuguese dictionaries have been discontinued. You can still choose a translation language.",
             },
             {
                 question: "Does Verbik require an account?",
@@ -216,6 +217,7 @@ export const apps: AppConfig[] = [
             },
         ],
         appStoreUrl: "https://apps.apple.com/us/app/verbik-hebrew-verbs/id6788358735",
+        campaignUrl: "https://apps.apple.com/app/apple-store/id6788358735?pt=128152731&ct=verbik_web&mt=8",
         privacyMessage: "The Hebrew dictionary, grammar, and practice work offline. No account or in-app ads. See our privacy policy for analytics details.",
     },
 ];

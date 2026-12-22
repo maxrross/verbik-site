@@ -170,7 +170,7 @@ export function Hero({
                                                 alt={sidePreviewAlt(index)}
                                                 width={1104}
                                                 height={2400}
-                                                sizes="(min-width: 640px) 35vw, 1px"
+                                                sizes="(min-width: 640px) min(35vw, 290px), 1px"
                                                 className="w-full h-auto drop-shadow-[0_26px_52px_rgba(0,0,0,0.4)]"
                                             />
                                         </motion.div>
@@ -182,7 +182,8 @@ export function Hero({
                                             alt={heroPreviewAlt}
                                             width={1104}
                                             height={2400}
-                                            sizes="(min-width: 640px) 42vw, 1px"
+                                            sizes="(min-width: 640px) min(42vw, 330px), 1px"
+                                            fetchPriority="high"
                                             className="w-full h-auto drop-shadow-[0_28px_56px_rgba(0,0,0,0.44)]"
                                         />
                                     </motion.div>
@@ -268,7 +269,7 @@ export function Hero({
                 <motion.div className="flex w-full flex-col items-center gap-6 sm:gap-7 pt-4 sm:pt-6 text-center">
                     <div className="flex w-full flex-col sm:w-auto sm:flex-row gap-4 sm:gap-7">
                         <a
-                            href={app.appStoreUrl}
+                            href={app.campaignUrl}
                             target={hasExternalStoreUrl ? "_blank" : undefined}
                             rel={hasExternalStoreUrl ? "noopener noreferrer" : undefined}
                             className="inline-flex w-full sm:w-auto items-center justify-center gap-3 px-5 sm:px-6 py-3.5 sm:py-4 font-semibold text-base sm:text-lg bg-black text-white visited:text-white active:text-white hover:text-white active:bg-black hover:bg-[#333] border border-black/20 shadow rounded-xl transition"

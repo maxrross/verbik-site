@@ -26,8 +26,11 @@ export default function HomePage() {
     const pageUrl = new URL("/", studio.siteUrl).toString();
     const softwareApplicationSchema = {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        name: app.appName,
+        "@type": ["SoftwareApplication", "Product"],
+        "@id": pageUrl + "#app",
+        brand: { "@type": "Brand", name: app.appName },
+        name: "Verbik: Hebrew Verbs",
+        alternateName: app.appName,
         description: app.description,
         applicationCategory: "ReferenceApplication",
         operatingSystem: "iOS 17.0 or later, iPadOS 17.0 or later",
@@ -36,12 +39,13 @@ export default function HomePage() {
         sameAs: app.appStoreUrl,
         image: new URL(app.iconImage, studio.siteUrl).toString(),
         screenshot: app.galleryImages.map((image) => new URL(image, studio.siteUrl).toString()),
-        softwareVersion: "1.9.6",
+        softwareVersion: "1.10.0",
         featureList: app.features.map((feature) => feature.title),
         offers: [
             {
                 "@type": "Offer",
-                name: "Verbik",
+                name: "Free download with 300 complete Hebrew entries",
+                url: app.appStoreUrl,
                 price: "0",
                 priceCurrency: "USD",
                 availability: "https://schema.org/InStock",
@@ -49,7 +53,10 @@ export default function HomePage() {
         ],
         publisher: {
             "@type": "Organization",
+            "@id": pageUrl + "#publisher",
             name: studio.developerName,
+            email: studio.supportEmail,
+            logo: new URL(studio.logoPath, studio.siteUrl).href,
             url: studio.siteUrl,
         },
     };

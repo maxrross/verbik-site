@@ -13,7 +13,7 @@ export default function TermsPage() {
             <article className="mx-auto max-w-4xl rounded-3xl bg-gray-50 p-5 shadow-outline sm:p-7 md:p-10">
                 <small className="mb-4 inline-flex font-semibold uppercase tracking-wider text-[#5A00F5]">Legal</small>
                 <h1 className="mb-3 text-3xl font-bold text-zinc-900 md:text-4xl">Verbik Terms of Use</h1>
-                <p className="mb-10 text-zinc-500">Last updated: September 4, 2026</p>
+                <p className="mb-10 text-zinc-500">Last updated: December 22, 2026</p>
 
                 <div className="space-y-7 leading-relaxed text-zinc-700 md:space-y-9">
                     <section>
@@ -26,16 +26,16 @@ export default function TermsPage() {
                     <section>
                         <h2 className="mb-2 text-xl font-semibold text-zinc-900">What Verbik provides</h2>
                         <p>
-                            Verbik is a language-reference app for searching Russian, Spanish, Italian, French, European Portuguese, and Hebrew words and forms, viewing definitions and grammar, listening to pronunciation, and saving favorites and recents. It is a reference tool, not a course, translator for every sentence, or guarantee of linguistic correctness.
+                            Verbik is a language-reference app for searching Hebrew words and forms, viewing definitions and grammar, listening to pronunciation, and saving favorites and recents. It is a reference tool, not a course, translator for every sentence, or guarantee of linguistic correctness.
                         </p>
                     </section>
 
                     <section className="rounded-2xl border border-violet-200 bg-violet-50 p-5 sm:p-6">
                         <h2 className="mb-3 text-xl font-semibold text-zinc-900">Free access and Verbik Pro</h2>
                         <ul className="list-disc space-y-2 pl-5">
-                            <li>Verbik is free to download. Version 1.9 introduces a language-specific preview followed by a Pro plan for full access. Until that version is available, the offers in your installed App Store version apply.</li>
-                            <li>New Pro plans in version 1.9 are auto-renewable subscriptions: $39.99 per year or $9.99 per month in the U.S. Eligible new subscribers may receive a 7-day free trial on the annual plan. The monthly plan has no introductory free trial.</li>
-                            <li>The annual trial converts to the displayed annual charge unless canceled. Subscriptions renew automatically unless canceled at least 24 hours before the current period ends. Manage or cancel in Apple Account subscription settings. Deleting Verbik does not cancel a subscription.</li>
+                            <li>Verbik is free to download. Complete entries for the 300 most common Hebrew words are free. Pro unlocks every word, Daily Practice and games.</li>
+                            <li>New Pro plans are auto-renewable subscriptions: $39.99 per year or $9.99 per month in the U.S. Apple shows any eligible introductory trial before purchase.</li>
+                            <li>A trial converts to the displayed subscription charge unless canceled. Subscriptions renew automatically unless canceled at least 24 hours before the current period ends. Manage or cancel in Apple Account subscription settings. Deleting Verbik does not cancel a subscription.</li>
                             <li>The price, trial eligibility, period, and local currency displayed by Apple when you confirm a purchase control. Access continues for the entitled period after cancellation.</li>
                             <li>Existing non-consumable lifetime Pro purchases remain honored without a subscription or another payment. Buying a new subscription is never required to retain that purchased access.</li>
                             <li>Apple processes payment, purchase restoration, taxes, family or account eligibility, and refund requests.</li>

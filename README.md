@@ -20,7 +20,7 @@ help and policy copy against the released build on each App Store update.
 
 After a successful production deployment the IndexNow workflow verifies the
 live revision, sitemap, canonicals, removals and public key. It submits changed
-URLs and caches page fingerprints on success. A cold cache resynchronizes all
+URLs and stores page fingerprints as a workflow artifact on success. Expired artifacts trigger a resync of all
 URLs including the five discontinued dictionaries. Run the workflow manually
 if a deployment event is missed. A successful notification says nothing about
 indexing. Verify that separately in Search Console and Bing Webmaster Tools.

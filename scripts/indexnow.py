@@ -89,11 +89,13 @@ def run(args):
         with urlopen(request,timeout=25) as response:
             print("IndexNow HTTP",response.status)
             assert response.status in (200,202)
-        args.state.write_text(json.dumps(current,sort_keys=True))
+    if args.submit or args.snapshot:
+        args.state.write_text(json.dumps(current,sort_keys=True,indent=2)+"\n")
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--state',type=Path,default=Path('.indexnow.json'))
+    parser.add_argument('--snapshot',action='store_true',help='Record a baseline without notifying search engines')
     parser.add_argument('--submit',action='store_true')
     parser.add_argument('--sha')
     run(parser.parse_args())
